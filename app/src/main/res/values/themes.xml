@@ -1,0 +1,6 @@
+<resources>
+    <!-- A minimal base theme. Compose's own MaterialTheme (see ui/theme) drives
+         the in-app colours; this XML theme mainly affects the splash/window
+         before Compose takes over. -->
+    <style name="Theme.FxConverter" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
